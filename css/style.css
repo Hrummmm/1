@@ -1,0 +1,269 @@
+@font-face {
+  font-family: "Antipasto Pro";
+  font-weight: 400;
+  font-style: normal;
+  src: local("Antipasto Pro Regular"),
+    local("AntipastoPro-Regular"),
+    url("../fonts/AntipastoPro-Regular.woff2") format('woff2'),
+    url("../fonts/AntipastoPro-Regular.woff") format('woff'),
+    url("../fonts/AntipastoPro-Regular.eot") format('eot');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Antipasto Pro";
+  font-weight: 800;
+  font-style: normal;
+  src: local("Antipasto Pro Extra Bold"),
+    local("AntipastoPro-ExtraBold"),
+    url("../fonts/AntipastoPro-ExtraBold.woff2") format('woff2'),
+    url("../fonts/AntipastoPro-ExtraBold.woff") format('woff'),
+    url("../fonts/AntipastoPro-ExtraBold.eot") format('eot');
+  font-display: swap;
+}
+
+/* //-----------------------------------------------------------------------------------------------// */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Open Sans', "Antipasto Pro", Arial, sans-serif;
+  background-color: #bbaf9585;
+}
+
+.container {
+  width: 80%;
+  margin: 0 auto;
+}
+
+.header {
+  background-color: #fff;
+  padding: 10px 0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  font-size: 16px;
+}
+
+.header .logo {
+  width: 50px;
+  height: 50px;
+  margin-right: 20px;
+}
+
+.header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header__title a {
+  display: flex;
+  align-items: center;
+  color: rgb(36, 221, 36);
+  text-decoration: none;
+  font-size: 35px;
+  margin: -30px;
+  padding: -30px 0;
+}
+
+.header__title a:hover {
+  color: rgb(59, 145, 9);
+}
+
+.header__list {
+  display: flex;
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.header__item {
+  margin: 0 15px;
+}
+
+.header__link {
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.header__link:hover {
+  color: rgb(9, 187, 48);
+  text-decoration: underline;
+}
+
+.main-title {
+  text-align: center;
+  font-size: 36px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.main__text a {
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+}
+
+.main__text a:hover {
+  color: rgb(9, 187, 48);
+  text-decoration: underline;
+}
+
+.product-image {
+  display: block;
+  margin: 0 auto 20px;
+  max-width: 350px;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.product-section {
+  margin-bottom: 25px;
+}
+
+.product-subtitle {
+  font-style: italic;
+  text-align: center;
+  font-size: 1.2em;
+  color: #555;
+}
+
+.product-varieties,
+.product-care,
+.product-sorts {
+  list-style-position: inside;
+  padding-left: 20px;
+}
+
+.product-details {
+  border-top: 1px solid #ccc;
+  border-bottom: 1px solid #ccc;
+  padding: 20px 0;
+  margin: 30px 0;
+  text-align: center;
+  background-color: #fafafa;
+}
+
+.product-description {
+  font-size: 1em;
+  color: #444;
+}
+
+.product-price {
+  font-size: 1.5em;
+  font-weight: bold;
+  margin: 15px 0;
+  color: #000;
+}
+
+.products__title {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.products__button,
+.product-order-button {
+  background-color: rgb(36, 221, 36);
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 1.1em;
+  text-transform: uppercase;
+}
+
+.products__button a,
+.product-order-button a {
+  color: white;
+  text-decoration: none;
+}
+
+.products__button:hover,
+.product-order-button:hover {
+  background-color: rgb(9, 187, 48);
+}
+
+.footer {
+  padding: 20px 0;
+  text-align: center;
+  background-color: #333;
+  color: #fff;
+  margin: 0px;
+  padding: -20px;
+  font-size: 18px;
+}
+
+.footer__text {
+  margin: 5px 0;
+}
+
+.footer__socials {
+  list-style-type: none;
+  padding: 0;
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+}
+
+.footer__social {
+  margin: 0 15px;
+}
+
+.footer__link {
+  color: #fff;
+  text-decoration: none;
+}
+
+.footer__link:hover {
+  text-decoration: underline;
+  color: rgb(36, 221, 36);
+}
+
+@media screen and (max-width: 768px) {
+  .header .container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .header__list {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .header__item {
+    margin: 10px 0;
+  }
+
+  .main-title {
+    font-size: 28px;
+  }
+
+  .product-image {
+    max-width: 100%;
+  }
+
+  .products__title {
+    font-size: 20px;
+  }
+
+  .footer {
+    font-size: 16px;
+  }
+
+  .footer__socials {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footer__social {
+    margin: 5px 0;
+  }
+
+  .footer__text {
+    font-size: 14px;
+  }
+
+}
